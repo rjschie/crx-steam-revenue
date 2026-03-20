@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Steam Revenue Estimate",
+  "version": "0.1.0",
+  "description": "Adds a simple estimated revenue line to Steam store pages.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://store.steampowered.com/app/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
